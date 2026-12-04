@@ -9,6 +9,7 @@
 ![Minecraft 26.1.2](https://img.shields.io/badge/Minecraft-26.1.2-5C8A3C)
 ![NeoForge](https://img.shields.io/badge/Mod%20loader-NeoForge-orange)
 ![Release 1.0.0](https://img.shields.io/badge/Release-1.0.0-blueviolet)
+[![CurseForge](https://img.shields.io/badge/Download-CurseForge-orange)](https://www.curseforge.com/minecraft/mc-mods/unendables)
 
 Unendables adds infinite resources, powerful modules and reusable utilities designed to reduce repetitive tasks without breaking progression. Unlock new possibilities through five tiers of Unending Cores.
 
@@ -76,7 +77,7 @@ Energy, item and fluid transfers use NeoForge capabilities for compatibility wit
 ## Installation
 
 1. Install **Minecraft Java Edition 26.1.2** and **NeoForge 26.1.2.130 or newer compatible version**.
-2. Download the Unendables release JAR from [GitHub Releases](https://github.com/maartentje/Unendables/releases) and place it in the instance's `mods` folder. For multiplayer, install it on both the server and connecting clients.
+2. Download the Unendables release JAR from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/unendables) (once approved) or [GitHub Releases](https://github.com/maartentje/Unendables/releases) and place it in the instance's `mods` folder. For multiplayer, install it on both the server and connecting clients.
 3. Launch the game. No additional mods are required.
 
 ## More information
