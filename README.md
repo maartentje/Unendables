@@ -12,7 +12,9 @@
 
 Unendables adds infinite resources, powerful modules and reusable utilities designed to reduce repetitive tasks without breaking progression. Unlock new possibilities through five tiers of Unending Cores.
 
-*Screenshot: Unendables items and machines — TODO.*
+![Unendables items displayed in item frames, with machines lined up below](docs/images/items-and-machines.png)
+
+*Unending utilities, modules, cores and machines at a glance.*
 
 ## What you can build
 
@@ -38,19 +40,21 @@ Choose from 22 modules and combine the abilities that suit your playstyle.
 
 Sneak-right-click a module to toggle it. Use a Module Controller to manage multiple modules together, or press **U** to open an available controller.
 
-*Screenshot: Modules and Module Controller interface — TODO.*
+![Module Controller interface containing several Unending Modules](docs/images/module-controller.png)
+
+*Store and manage multiple Unending Modules in a single controller.*
 
 ### Unending energy
 
 Choose between Proximity, Unstable, Stabilized and Perfected Energy Cells. Earlier cells have limitations, while later cells provide more powerful energy generation.
 
-*Screenshot: Energy Cells connected to machines — TODO.*
-
 ### Resource replication
 
 The Stabilized Replicator produces basic materials, while the Perfected Replicator also supports valuable resources. The Perfected Fluid Replicator generates water and lava by default. Connect compatible inventories, tanks or pipes to automate collection.
 
-*Screenshot: Item and Fluid Replicators in action — TODO.*
+![Item Replicator displaying a floating diamond beside a Fluid Replicator displaying lava](docs/images/resource-replication.png)
+
+*Replicate valuable resources and fluids using the Perfected Replicators.*
 
 ## Getting started
 
