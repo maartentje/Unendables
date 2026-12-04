@@ -30,11 +30,11 @@ public final class EnergyConfig {
             .translation("unendables.configuration.perfected.output").defineInRange("perfectedEnergyOutput", 2000, 0, Integer.MAX_VALUE);
     public static final ModConfigSpec.IntValue REPLICATOR_INTERVAL = BUILDER.comment("Ticks between generation and output attempts.")
             .translation("unendables.configuration.replicator.interval").defineInRange("replicatorGenerationIntervalTicks", 20, 1, 1200000);
-    public static final ModConfigSpec.IntValue REPLICATOR_ITEMS = BUILDER.comment("Items generated per cycle.")
+    public static final ModConfigSpec.IntValue REPLICATOR_ITEMS = BUILDER.comment("Maximum items generated per cycle, limited by the replicated item\'s default stack size and available buffer space.")
             .translation("unendables.configuration.replicator.items").defineInRange("replicatorItemsPerCycle", 20, 1, 1000000);
     public static final ModConfigSpec.IntValue PERFECTED_REPLICATOR_INTERVAL = BUILDER.comment("Ticks between generation and output attempts.")
             .translation("unendables.configuration.replicator.interval").defineInRange("perfectedReplicatorGenerationIntervalTicks", 20, 1, 1200000);
-    public static final ModConfigSpec.IntValue PERFECTED_REPLICATOR_ITEMS = BUILDER.comment("Items generated per cycle.")
+    public static final ModConfigSpec.IntValue PERFECTED_REPLICATOR_ITEMS = BUILDER.comment("Maximum items generated per cycle, limited by the replicated item\'s default stack size and available buffer space.")
             .translation("unendables.configuration.replicator.items").defineInRange("perfectedReplicatorItemsPerCycle", 64, 1, 1000000);
     public static final ModConfigSpec.IntValue PERFECTED_FLUID_REPLICATOR_OUTPUT = BUILDER.comment("Fluid generated per tick by the Perfected Fluid Replicator, in mB/t.")
             .translation("unendables.configuration.fluid_replicator.output").defineInRange("perfectedFluidReplicatorOutput", 1000, 1, 100000);
