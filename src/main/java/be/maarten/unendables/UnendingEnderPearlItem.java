@@ -32,7 +32,8 @@ public class UnendingEnderPearlItem extends EnderpearlItem {
 
     @SubscribeEvent
     public static void onPearlTeleport(EntityTeleportEvent.EnderPearl event) {
-        if (event.getPearlEntity().getItem().is(Unendables.UNENDING_ENDER_PEARL.get())) {
+        if (AvailabilityConfig.isEnabled(Unendables.UNENDING_ENDER_PEARL)
+                && event.getPearlEntity().getItem().is(Unendables.UNENDING_ENDER_PEARL.get())) {
             event.setAttackDamage(0.0F);
         }
     }
