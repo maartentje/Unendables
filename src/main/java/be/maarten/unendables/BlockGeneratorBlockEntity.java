@@ -93,9 +93,11 @@ public class BlockGeneratorBlockEntity extends BlockEntity implements MenuProvid
         int interval = EnergyConfig.replicatorInterval(generator.isPerfected());
         if (Math.floorMod(level.getGameTime() + pos.asLong(), (long) interval) != 0) return;
         ItemStack template = generator.template.getItem(0);
-        ItemResource resource = ItemResource.of(template);
+        // Replicate the item type, not custom data such as inventories or stored energy.
+        ItemStack generatedStack = new ItemStack(template.getItem());
+        ItemResource resource = ItemResource.of(generatedStack);
         int stored = generator.output.getAmountAsInt(0);
-        int generated = Math.min(EnergyConfig.replicatorItems(generator.isPerfected()), template.getMaxStackSize() - stored);
+        int generated = Math.min(EnergyConfig.replicatorItems(generator.isPerfected()), generatedStack.getMaxStackSize() - stored);
         if (generated > 0) generator.output.set(0, resource, stored + generated);
         Direction[] directions = Direction.values();
         int start = (int) Math.floorMod(level.getGameTime() / interval + pos.asLong(), (long) directions.length);
@@ -118,8 +120,11 @@ public class BlockGeneratorBlockEntity extends BlockEntity implements MenuProvid
         template.setItem(0, in.read("template", ItemStack.OPTIONAL_CODEC).orElse(ItemStack.EMPTY));
         ItemStack saved = in.read("output", ItemStack.OPTIONAL_CODEC).orElse(ItemStack.EMPTY);
         ItemStack selected = template.getItem(0);
-        if (!saved.isEmpty() && ItemStack.isSameItemSameComponents(saved, selected)) {
-            output.set(0, ItemResource.of(saved), Math.min(saved.getCount(), selected.getMaxStackSize()));
+        if (!saved.isEmpty() && !selected.isEmpty()) {
+            ItemStack generatedStack = new ItemStack(selected.getItem());
+            if (ItemStack.isSameItemSameComponents(saved, generatedStack)) {
+                output.set(0, ItemResource.of(generatedStack), Math.min(saved.getCount(), generatedStack.getMaxStackSize()));
+            }
         }
     }
     @Override public void preRemoveSideEffects(BlockPos pos, BlockState state) {
