@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": ["PSA", " C ", " T "],
+  "key": {"P":"minecraft:iron_pickaxe","S":"minecraft:iron_sword","A":"minecraft:iron_axe","C":"unendables:unending_core_one","T":"minecraft:stick"},
+  "result": {"id": "unendables:unending_iron_multitool"}
+}

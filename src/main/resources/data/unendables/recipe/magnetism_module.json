@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["L R", "ICI", "III"],
+  "key": {"L":"minecraft:lapis_block","R":"minecraft:redstone_block","I":"minecraft:iron_block","C":"unendables:unending_core_one"},
+  "result": {"id": "unendables:magnetism_module"}
+}

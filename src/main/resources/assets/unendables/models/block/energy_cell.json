@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "particle": "#side",
+    "bottom": "unendables:block/energy_cell_bottom"
+  }
+}

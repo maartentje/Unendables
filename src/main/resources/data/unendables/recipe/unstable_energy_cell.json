@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"misc","pattern":["RGR","BCB","RGR"],"key":{"R":"minecraft:redstone_block","G":"minecraft:gold_block","B":"minecraft:blaze_rod","C":"unendables:unending_core_two"},"result":{"id":"unendables:unstable_energy_cell","count":1}}

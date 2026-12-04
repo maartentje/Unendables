@@ -1,0 +1,89 @@
+### Gradle ###
+.gradle
+build/
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/**/build/
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/**/out/
+
+.run/
+
+### Eclipse ###
+.apt_generated
+.classpath
+.eclipse/
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/**/bin/
+
+### VS Code ###
+.vscode/
+
+### Mac OS ###
+.DS_Store
+Thumbs.db
+
+### Minecraft Modding ###
+run/
+run-*/
+/config/
+/world/
+/world_nether/
+/world_the_end/
+/server.properties
+/eula.txt
+**/playerdata/
+*.log
+*.log.*
+*.hprof
+hs_err_pid*
+replay_pid*
+crash-reports/
+saves/
+!**/src/**/run/
+**/src/generated/**/.cache/
+repo/
+!**/src/**/repo/
+
+### Secrets and local configuration ###
+.env
+.env.*
+!.env.example
+!.env.*.example
+.envrc
+.netrc
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+credentials.json
+credentials.properties
+secrets.json
+secrets.properties
+/local.properties
+/gradle-local.properties
+
+### Local AI tooling and session data ###
+/.opencode/
+/.claude/
+
+### Temporary files ###
+*.swp
+*.swo
+*.tmp
+*.bak
+*~

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["GEG", "ACA", "GEG"],
+  "key": {"G":"minecraft:golden_carrot","E":"minecraft:spider_eye","A":"minecraft:amethyst_shard","C":"unendables:unending_core_two"},
+  "result": {
+    "id": "unendables:night_vision_module"
+  }
+}

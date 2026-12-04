@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["MBM", "OCO", "MBM"],
+  "key": {"M":"minecraft:magma_cream","B":"minecraft:blaze_rod","O":"minecraft:obsidian","C":"unendables:unending_core_two"},
+  "result": {
+    "id": "unendables:fire_resistance_module"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["SRS", "BCB", "SRS"],
+  "key": {"S":"minecraft:sugar","R":"minecraft:redstone_block","B":"minecraft:golden_boots","C":"unendables:unending_core_two"},
+  "result": {
+    "id": "unendables:swiftness_module"
+  }
+}

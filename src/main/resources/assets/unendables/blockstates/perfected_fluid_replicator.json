@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"unendables:block/perfected_fluid_replicator"},"facing=east":{"model":"unendables:block/perfected_fluid_replicator","y":90},"facing=south":{"model":"unendables:block/perfected_fluid_replicator","y":180},"facing=west":{"model":"unendables:block/perfected_fluid_replicator","y":270}}}

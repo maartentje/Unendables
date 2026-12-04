@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["BBB", "BUB", "BBB"],
+  "key": {"B":"minecraft:bread","U":"unendables:unending_bread"},
+  "result": {"id": "unendables:feeding_module"}
+}

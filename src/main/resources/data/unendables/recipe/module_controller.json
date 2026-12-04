@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["IRI", "HCH", "IRI"],
+  "key": {"I":"minecraft:iron_ingot","R":"minecraft:comparator","H":"minecraft:chest","C":"unendables:unending_core_one"},
+  "result": {"id": "unendables:module_controller"}
+}

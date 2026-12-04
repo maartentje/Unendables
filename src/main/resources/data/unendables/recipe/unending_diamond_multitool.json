@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": ["DDD", "DMD", "DDD"],
+  "key": {
+    "D": "minecraft:diamond_block",
+    "M": "unendables:unending_iron_multitool"
+  },
+  "result": {"id": "unendables:unending_diamond_multitool"}
+}

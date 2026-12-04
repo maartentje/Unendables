@@ -1,0 +1,7 @@
+{
+  "type": "unendables:unending_water_bucket_crafting",
+  "category": "misc",
+  "pattern": ["WWW", "WCW", "WWW"],
+  "key": {"W":"minecraft:water_bucket","C":"unendables:unending_core_one"},
+  "result": {"id": "unendables:unending_water_bucket"}
+}

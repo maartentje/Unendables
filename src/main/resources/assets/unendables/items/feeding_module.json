@@ -1,0 +1,48 @@
+{
+  "model": {
+    "type": "minecraft:composite",
+    "models": [
+      {
+        "type": "minecraft:condition",
+        "property": "minecraft:has_component",
+        "component": "unendables:module_inactive",
+        "on_true": {
+          "type": "minecraft:model",
+          "model": "unendables:item/feeding_module",
+          "tints": [
+            {"type": "minecraft:constant", "value": 16777215},
+            {"type": "minecraft:constant", "value": 6316128}
+          ]
+        },
+        "on_false": {
+          "type": "minecraft:model",
+          "model": "unendables:item/feeding_module",
+          "tints": [
+            {"type": "minecraft:constant", "value": 16777215},
+            {"type": "minecraft:constant", "value": 15241269}
+          ]
+        }
+      },
+      {
+        "type": "minecraft:model",
+        "model": "minecraft:item/cooked_beef",
+        "transformation": {
+          "left_rotation": [0.0, 0.0, 0.0, 1.0],
+          "right_rotation": [0.0, 0.0, 0.0, 1.0],
+          "scale": [0.3125, 0.3125, 1.0],
+          "translation": [0.34375, 0.34375, 0.002]
+        }
+      },
+      {
+        "type": "minecraft:model",
+        "model": "minecraft:item/cooked_beef",
+        "transformation": {
+          "left_rotation": [0.0, 0.0, 0.0, 1.0],
+          "right_rotation": [0.0, 0.0, 0.0, 1.0],
+          "scale": [0.3125, 0.3125, 1.0],
+          "translation": [0.34375, 0.34375, -0.002]
+        }
+      }
+    ]
+  }
+}

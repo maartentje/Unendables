@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "minecraft:netherite_upgrade_smithing_template",
+  "base": "unendables:unending_diamond_multitool",
+  "addition": "unendables:unending_core_two",
+  "result": {"id": "unendables:unending_netherite_multitool"}
+}

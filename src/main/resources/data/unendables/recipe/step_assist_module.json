@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["BCB", "B B"],
+  "key": {"B":"minecraft:leather_boots","C":"unendables:unending_core_one"},
+  "result": {"id": "unendables:step_assist_module"}
+}

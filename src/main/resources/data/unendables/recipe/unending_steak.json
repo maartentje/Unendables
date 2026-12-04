@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["SSS", "SUS", "SSS"],
+  "key": {"S":"minecraft:cooked_beef","U":"unendables:unending_bread"},
+  "result": {"id": "unendables:unending_steak"}
+}

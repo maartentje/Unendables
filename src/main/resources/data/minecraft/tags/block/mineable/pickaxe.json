@@ -1,0 +1,4 @@
+{
+  "replace": false,
+  "values": ["unendables:proximity_energy_cell", "unendables:unstable_energy_cell", "unendables:stabilized_energy_cell", "unendables:perfected_energy_cell", "unendables:stabilized_replicator", "unendables:perfected_replicator", "unendables:perfected_fluid_replicator"]
+}

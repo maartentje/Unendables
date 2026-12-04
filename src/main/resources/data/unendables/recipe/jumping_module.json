@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["RSR", "SCS", "RSR"],
+  "key": {"R":"minecraft:rabbit_foot","S":"minecraft:slime_block","C":"unendables:unending_core_two"},
+  "result": {
+    "id": "unendables:jumping_module"
+  }
+}

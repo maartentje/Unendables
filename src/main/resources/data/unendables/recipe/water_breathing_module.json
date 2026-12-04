@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["PNP", "KCK", "PNP"],
+  "key": {"P":"minecraft:pufferfish","N":"minecraft:nautilus_shell","K":"minecraft:dried_kelp_block","C":"unendables:unending_core_two"},
+  "result": {
+    "id": "unendables:water_breathing_module"
+  }
+}

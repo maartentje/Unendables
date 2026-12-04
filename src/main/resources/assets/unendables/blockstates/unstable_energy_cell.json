@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "lit=false": { "model": "unendables:block/unstable_energy_cell_inactive" },
+    "lit=true": { "model": "unendables:block/unstable_energy_cell_active" }
+  }
+}

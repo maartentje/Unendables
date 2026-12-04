@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "unendables:item/module_base",
+    "layer1": "unendables:item/module_overlay",
+    "layer2": "unendables:item/charging_module_icon"
+  }
+}

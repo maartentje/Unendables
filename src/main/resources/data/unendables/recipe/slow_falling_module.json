@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["FPF", "PCP", "FPF"],
+  "key": {"F":"minecraft:feather","P":"minecraft:phantom_membrane","C":"unendables:unending_core_two"},
+  "result": {
+    "id": "unendables:slow_falling_module"
+  }
+}

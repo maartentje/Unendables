@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["AEA", "GCG", "AEA"],
+  "key": {"A":"minecraft:spectral_arrow","E":"minecraft:ender_eye","G":"minecraft:glowstone","C":"unendables:unending_core_three"},
+  "result": {"id": "unendables:tracking_module"}
+}

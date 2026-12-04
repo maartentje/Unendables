@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"misc","pattern":["DOD","PCP","DOD"],"key":{"D":"minecraft:diamond","O":"minecraft:obsidian","P":"minecraft:piston","C":"unendables:unending_core_three"},"result":{"id":"unendables:stabilized_replicator","count":1}}

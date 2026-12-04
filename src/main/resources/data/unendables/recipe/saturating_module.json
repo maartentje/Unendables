@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["GSG", "ACA", "GFG"],
+  "key": {"G":"minecraft:golden_carrot","S":"unendables:unending_steak","A":"minecraft:golden_apple","C":"unendables:unending_core_three","F":"unendables:feeding_module"},
+  "result": {"id": "unendables:saturating_module"}
+}

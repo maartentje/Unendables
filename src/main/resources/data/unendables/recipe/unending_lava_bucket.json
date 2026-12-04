@@ -1,0 +1,7 @@
+{
+  "type": "unendables:unending_lava_bucket_crafting",
+  "category": "misc",
+  "pattern": ["LWL", "LCL", "LLL"],
+  "key": {"L":"minecraft:lava_bucket","W":"unendables:unending_water_bucket","C":"unendables:unending_core_two"},
+  "result": {"id": "unendables:unending_lava_bucket"}
+}

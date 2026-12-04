@@ -1,0 +1,25 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "minecraft:has_component",
+    "component": "unendables:module_inactive",
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "unendables:item/charging_module",
+      "tints": [
+        {"type": "minecraft:constant", "value": 16777215},
+        {"type": "minecraft:constant", "value": 6316128},
+        {"type": "minecraft:constant", "value": 16777215}
+      ]
+    },
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "unendables:item/charging_module",
+      "tints": [
+        {"type": "minecraft:constant", "value": 16777215},
+        {"type": "minecraft:constant", "value": 4250111},
+        {"type": "minecraft:constant", "value": 16777215}
+      ]
+    }
+  }
+}

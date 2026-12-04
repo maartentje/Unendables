@@ -1,0 +1,26 @@
+{
+  "values": [
+    "unendables:feeding_module",
+    "unendables:saturating_module",
+    "unendables:night_vision_module",
+    "unendables:water_breathing_module",
+    "unendables:antidote_module",
+    "unendables:purification_module",
+    "unendables:fire_resistance_module",
+    "unendables:lava_resistance_module",
+    "unendables:swiftness_module",
+    "unendables:resistance_module",
+    "unendables:instant_mining_module",
+    "unendables:totem_module",
+    "unendables:jumping_module",
+    "unendables:slow_falling_module",
+    "unendables:magnetism_module",
+    "unendables:tracking_module",
+    "unendables:step_assist_module",
+    "unendables:flight_module",
+    "unendables:jetpack_module",
+    "unendables:reach_module",
+    "unendables:invulnerability_module",
+    "unendables:charging_module"
+  ]
+}

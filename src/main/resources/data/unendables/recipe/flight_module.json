@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["FEF", "PCP", "FJF"],
+  "key": {"F":"minecraft:feather","P":"minecraft:phantom_membrane","E":"minecraft:elytra","C":"unendables:unending_core_four","J":"unendables:jetpack_module"},
+  "result": {"id": "unendables:flight_module"}
+}

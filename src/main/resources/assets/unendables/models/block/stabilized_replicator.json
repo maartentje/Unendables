@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "unendables:block/replicator_side",
+    "down": "unendables:block/replicator_bottom",
+    "up": "unendables:block/replicator_top",
+    "north": "unendables:block/replicator_front",
+    "south": "unendables:block/replicator_side",
+    "east": "unendables:block/replicator_side",
+    "west": "unendables:block/replicator_side"
+  }
+}

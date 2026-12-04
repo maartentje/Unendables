@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"misc","pattern":["ODO","SCS","ODO"],"key":{"O":"minecraft:obsidian","D":"minecraft:diamond_block","S":"minecraft:shield","C":"unendables:unending_core_four"},"result":{"id":"unendables:resistance_module","count":1}}
